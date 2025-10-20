@@ -1,0 +1,94 @@
+@import url("Reset.css");
+
+
+
+body {
+    overflow: hidden;
+}
+
+/* rieus_SL Source */
+body {
+    height: 100%;
+}
+
+#rieus_SL-In {
+    position: fixed;
+    width: 200px;
+    height: 100px;
+    bottom: 1px;
+    right: 20px;
+    margin-right: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(40, 40, 40, 0.7);
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    transform: translateY(100%);
+    transition: transform 0.8s ease-in-out;
+    z-index: 1000;
+    visibility: hidden;
+    padding: 2px;
+}
+
+/* Sponsors title */
+#sponsors-title {
+    color: white;
+    font-family: 'Fredoka', cursive;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Sponsors logos container */
+#sponsors-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Individual sponsor item container */
+.sponsor-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    text-align: center;
+}
+
+/* Individual sponsor logos */
+#rieus_SL-logo1,
+#rieus_SL-logo3,
+#rieus_SL-logo2 {
+    max-width: 45px;
+    max-height: 45px;
+    width: auto;
+    height: auto;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Sponsor name labels */
+.sponsor-name {
+    color: white;
+    font-family: 'Fredoka', cursive;
+    font-size: 10px;
+    font-weight: 500;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Animation classes */
+#rieus_SL-In.show {
+    transform: translateY(0);
+    visibility: visible;
+}
+
+#rieus_SL-In.hide {
+    transform: translateY(100%);
+}
